@@ -1,4 +1,5 @@
 ---
+layout: ../../layouts/Layout.astro
 title: 'Mi primer post en Astro'
 pubDate: 2026-06-30
 description: '¡Hola mundo! Este es mi primer artículo publicado en mi nuevo sitio web desarrollado con Astro.'

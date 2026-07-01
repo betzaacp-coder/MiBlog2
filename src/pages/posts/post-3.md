@@ -1,4 +1,5 @@
 ---
+layout: ../../layouts/Layout.astro
 title: 'Guía rápida: Cómo integrar Tailwind CSS en Astro'
 pubDate: 2026-07-05
 description: 'Aprende a estilizar tu sitio web de Astro utilizando Tailwind CSS en menos de cinco minutos.'

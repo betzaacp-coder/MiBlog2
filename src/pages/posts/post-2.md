@@ -1,4 +1,5 @@
 ---
+layout: ../../layouts/Layout.astro
 title: '¿Por qué Astro es tan malditamente rápido?'
 pubDate: 2026-07-02
 description: 'Analizamos el secreto detrás del rendimiento de Astro: la arquitectura de islas y el concepto de cero JavaScript por defecto.'

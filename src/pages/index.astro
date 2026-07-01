@@ -1,19 +1,14 @@
 ---
-import Navigation from "../component/Navigation.astro";
-import "../styles/style.css";
+import Layout from "../layouts/Layout.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<Navigation />
-     <h1>primera web en Astro</h1>
-	</body>
-</html>
+<Layout title="Inicio">
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Bienvenido a Mi Restaurante</h1>
+      <p>Descubre los sabores que te harán volver</p>
+      <a href="/blog" class="hero-btn">Ver menú</a>
+    </div>
+  </section>
+</Layout>
