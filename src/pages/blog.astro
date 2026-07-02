@@ -1,16 +1,17 @@
 ---
-import Layout from "../layouts/Layout.astro";
+import Layout from "../layouts/BaseLayout.astro";
 
-const posts = Object.values(import.meta.glob("./posts/*.md", { eager: true }));
-posts.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
----
+// const posts = Object.values(import.meta.glob("./posts/*.md", { eager: true }));
+// posts.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
+--- 
+
 
 <Layout title="Blog">
   <h1>primera web en Astro</h1>
   <h2>articulos</h2>
-  <ul>
+  <!-- <ul>
     {posts.map((post) => (
       <li><a href={post.url}>{post.title}</a></li>
     ))}
-  </ul>
+  </ul> -->
 </Layout>
